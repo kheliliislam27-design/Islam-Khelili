@@ -44,7 +44,7 @@ I enjoy solving complex problems, writing clean and efficient code, and continuo
 ## 📫 Connect with Me
 
 * LinkedIn: Islam Khelili
-* Email: *(add your email here)*
+* Email: kheliliislam27@gmail.com
 
 ---
 
